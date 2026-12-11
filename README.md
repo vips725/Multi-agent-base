@@ -67,7 +67,7 @@ This project serves as a scalable foundation for building enterprise AI applicat
 - PDF Storage
 - Generated Artifact Storage
 
----
+----
 
 ## 💳 Billing
 
